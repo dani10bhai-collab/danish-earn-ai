@@ -1,0 +1,2 @@
+# danish-earn-ai
+Alhamdulliah 
